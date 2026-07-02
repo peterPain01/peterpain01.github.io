@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nearyou.nearyou",
+      "sha256_cert_fingerprints": [
+        "86:3A:76:22:CE:07:9A:98:E2:93:37:6B:F7:96:91:22:27:F3:58:AC:6D:64:2D:60:71:96:93:BA:D6:AD:18:A0"
+      ]
+    }
+  }
+]
